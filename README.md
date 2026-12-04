@@ -4,6 +4,8 @@ Four MIT-licensed [OpenCode](https://opencode.ai) v2 plugins that put the inform
 
 四个 MIT 开源的 OpenCode v2 插件，补上原生界面里看不到的四类信息：账号额度、消息时间戳、子代理时间线、会话交棒树。可以单独装，也可以一起装。
 
+> 中文介绍：https://c456.com/tools/420
+
 ![OpenCode 插件四件套](assets/hero.png)
 
 ## 插件 / Plugins
